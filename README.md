@@ -24,16 +24,6 @@ Sur la période de test 2023–2024, avec la convention de récompense logarithm
 
 Ces résultats sont historiques et pédagogiques ; ils ne constituent pas un conseil financier.
 
-## Exécution
-
-Le fichier `Projet_RL_Bitcoin.ipynb` est déjà exécuté et contient les sorties. Pour le reproduire dans Google Colab :
-
-1. Ouvrir le notebook dans Colab.
-2. Exécuter **Runtime → Run all**.
-3. Une connexion Internet est nécessaire pour télécharger le CSV public Bitcoin.
-
-Les dépendances sont listées dans `requirements.txt`. Le notebook utilise uniquement `numpy`, `pandas` et `matplotlib` en plus de la bibliothèque standard Python.
-
 ## Données
 
 Les prix historiques quotidiens BTC/USD proviennent du fichier public :
