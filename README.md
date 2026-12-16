@@ -8,7 +8,7 @@ Raghye Meissara Bilal & Taleb Mohamed
 
 Ce projet applique l’apprentissage par renforcement à une décision d’allocation quotidienne entre cash et Bitcoin. L’environnement est entièrement écrit en Python, sans Gymnasium. L’agent observe un état discret construit à partir du momentum, de la volatilité, du drawdown et de sa position actuelle, puis choisit l’action `cash` ou `Bitcoin`.
 
-Le notebook compare **SARSA**, **Q-learning** et **Double Q-learning**, avec des baselines, une évaluation hors échantillon, une analyse multi-graines, une sensibilité aux coûts de transaction, un bootstrap temporel et une ablation de l’état.
+Le projet compare **SARSA**, **Q-learning** et **Double Q-learning**, avec des baselines, une évaluation hors échantillon, une analyse multi-graines, une sensibilité aux coûts de transaction, un bootstrap temporel et une ablation de l’état.
 
 ## Résultats principaux
 
